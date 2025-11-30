@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>amin — Restaurant à Rabat</title>
+  <meta name="description" content="amin — Cuisine marocaine authentique, terrasse, ouvert tard. 12 Av. Hassan II, Rabat. Réservations : 0694243901" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#007bff; /* warm Moroccan accent */
+      --dark:#1b1b1b;
+      --muted:#666;
+      --card:#fff8f4;
+      --glass: rgba(255,255,255,0.06);
+      font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#fff 0%, #fff6f2 100%);color:var(--dark);line-height:1.5}
+    header{background:linear-gradient(90deg, rgba(179,58,26,0.06), rgba(0,0,0,0.02)), url('') center/cover no-repeat; padding:28px 16px}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .badge{width:56px;height:56px;border-radius:12px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-family:'Playfair Display';font-size:20px}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--dark);text-decoration:none;font-weight:500}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center;padding:28px 0}
+    .hero h1{font-family:'Playfair Display';font-size:36px;margin:0 0 8px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn.outline{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(0,0,0,0.06)}
+
+    /* Info column */
+    .info {display:flex;flex-direction:column;gap:12px}
+    .info .item{display:flex;align-items:center;gap:12px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Sections */
+    section{padding:28px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .menu-list{display:flex;flex-direction:column;gap:10px}
+    .menu-item{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(0,0,0,0.04);padding-bottom:8px}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+
+    footer{padding:24px 0;border-top:1px solid rgba(0,0,0,0.04);margin-top:24px}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #eee}
+
+    @media(max-width:940px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      nav{display:none}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "amin",
+    "image": "",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Dar El aarssa, 12 Av. Hassan II",
+      "addressLocality": "Rabat",
+      "addressCountry": "MA"
+    },
+    "telephone": "+212694243901",
+    "servesCuisine": "Marocaine",
+    "priceRange": "50–100 MAD",
+    "openingHours": "Mo-Su 12:00-01:00"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <div class="logo">
+          <div class="badge">DL</div>
+          <div>
+            <div style="font-weight:700">amin</div>
+            <div class="muted" style="font-size:13px">Dar El aarssa, 12 Av. Hassan II, Rabat</div>
+          </div>
+        </div>
+        <nav>
+          <a href="#about">À propos</a>
+          <a href="#menu">Menu</a>
+          <a href="#gal">Galerie</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="hero">
+        <div>
+          <h1>amin — saveurs marocaines & terrasse</h1>
+          <p class="lead">Cuisine traditionnelle revisitée. Terrasse agréable, service convivial — ouvert tard jusqu'à 01:00.</p>
+          <div class="cta">
+            <a class="btn" href="tel:+212694243901">Appeler : 0694243901</a>
+            <a class="btn outline" href="#reservation">Réserver en ligne</a>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+            <div class="card info" style="max-width:420px">
+              <div class="item"><strong>Adresse</strong><div style="margin-left:auto" class="muted">Dar El aarssa, 12 Av. Hassan II, Rabat</div></div>
+              <div class="item"><strong>Horaires</strong><div style="margin-left:auto" class="muted">Ouvert · Ferme à 01:00</div></div>
+              <div class="item"><strong>Prix/personne</strong><div style="margin-left:auto" class="muted">50–100 MAD</div></div>
+              <div class="item"><strong>Services</strong><div style="margin-left:auto" class="muted">Terrasse</div></div>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 style="margin:0 0 8px">Réservation rapide</h3>
+            <form id="reservation" onsubmit="reserve(event)">
+              <input required name="name" placeholder="Nom" />
+              <input required name="phone" placeholder="Téléphone" />
+              <label style="font-size:13px;color:var(--muted)">Date & heure</label>
+              <input required type="datetime-local" name="datetime" />
+              <select name="covers">
+                <option>1 personne</option>
+                <option>2 personnes</option>
+                <option>3 personnes</option>
+                <option>4 personnes</option>
+                <option>Plus</option>
+              </select>
+              <button class="btn" type="submit">Envoyer la demande</button>
+            </form>
+            <p class="muted" style="font-size:13px;margin-top:10px">Nous confirmons par téléphone — ce formulaire envoie un e‑mail au personnel (simulation).</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <div style="display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <h2>À propos de amin</h2>
+          <p class="muted">Dar Larsa est un restaurant familial situé au cœur de Rabat, proposant des plats marocains préparés avec soin — tajines, couscous, pastillas et mezzés créatifs. Idéal pour repas en couple, en famille ou petits groupes, avec une belle terrasse pour les soirs doux.</p>
+          <ul class="muted">
+            <li>Terrasse extérieure</li>
+            <li>Options végétariennes disponibles</li>
+            <li>Service jusqu'à 01:00</li>
+          </ul>
+        </div>
+        <div style="width:360px">
+          <div class="card">
+            <strong>Contact</strong>
+            <p class="muted" style="margin:8px 0">Téléphone : <a href="tel:+212694243901">0694243901</a></p>
+            <p class="muted" style="margin:8px 0">Adresse : Dar El aarssa, 12 Av. Hassan II, Rabat</p>
+            <p class="muted" style="margin:8px 0">Signalé par 749 personnes</p>
+            <a class="btn" href="https://www.google.com/maps?q=Dar+El+aarssa,+12+Av.+Hassan+II,+Rabat" target="_blank" rel="noopener">Ouvrir dans Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <h2>Menu — Sélection</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Entrées</h3>
+          <div class="menu-list">
+            <div class="menu-item"><div>Harira maison</div><div class="muted">25 MAD</div></div>
+            <div class="menu-item"><div>Salade marocaine</div><div class="muted">20 MAD</div></div>
+            <div class="menu-item"><div>Brick au thon</div><div class="muted">28 MAD</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Plats</h3>
+          <div class="menu-list">
+            <div class="menu-item"><div>Tajine de poulet aux citrons confits</div><div class="muted">65 MAD</div></div>
+            <div class="menu-item"><div>Couscous royal</div><div class="muted">80 MAD</div></div>
+            <div class="menu-item"><div>Pastilla végétarienne</div><div class="muted">70 MAD</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Desserts & Boissons</h3>
+          <div class="menu-list">
+            <div class="menu-item"><div>Thé à la menthe</div><div class="muted">15 MAD</div></div>
+            <div class="menu-item"><div>Assiette de pâtisseries</div><div class="muted">30 MAD</div></div>
+            <div class="menu-item"><div>Jus frais</div><div class="muted">22 MAD</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gal">
+      <h2>Galerie</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1541542684-9d8f40b79f74?auto=format&fit=crop&w=800&q=60" alt="plats marocains" />
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60" alt="terrasse" />
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" alt="intérieur cosy" />
+      </div>
+    </section>
+
+    <section id="map-contact">
+      <div style="display:grid;grid-template-columns:1fr 420px;gap:18px;align-items:start">
+        <div class="card">
+          <h3>Où nous trouver</h3>
+          <div style="height:320px;border-radius:8px;overflow:hidden;margin-top:8px">
+            <iframe
+              src="https://www.google.com/maps?q=Dar+El+aarssa,+12+Av.+Hassan+II,+Rabat&output=embed"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 id="contact">Contact & Horaires</h3>
+          <p class="muted"><strong>Téléphone</strong><br/><a href="tel:+212694243901">0694243901</a></p>
+          <p class="muted"><strong>Horaires</strong><br/>Ouvert · Ferme à 01:00</p>
+          <p class="muted"><strong>Prix moyen</strong><br/>50–100 MAD / personne</p>
+          <a class="btn" href="tel:+212694243901">Appeler maintenant</a>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>amin</strong>
+        <div class="muted">Dar El aarssa, 12 Av. Hassan II, Rabat</div>
+      </div>
+        <div class="muted">© amin — Tous droits réservés</div>
+    </div>
+  </footer>
+
+  <script>
+    function reserve(e){
+      e.preventDefault();
+      // Simulate sending reservation: show a friendly message
+      const f = e.target;
+      const name = f.name.value || '---';
+      alert('Merci ' + name + " — votre demande de réservation a été envoyée. Nous vous contacterons au plus vite au téléphone.");
+      f.reset();
+    }
+  </script>
+</body>
+</html><meta name="google-site-verification" content="-l4xDChXHafqYCSVsEj2ei662a0mSLGqxh8fLvd-NGs" />
+
+<head>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اسم موقعك</title>
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="-l4xDChXHafqYCSVsEj2ei662a0mSLGqxh8fLvd-NGs" />
+    
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اسم موقعك</title>
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="-l4xDChXHafqYCSVsEj2ei662a0mSLGqxh8fLvd-NGs" />
+    
+</head>
+<body>
+    <!-- محتوى الموقع هنا -->
+</body>
+</html>
+
+</head>
